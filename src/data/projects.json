@@ -7,6 +7,10 @@
     "role": "Developer",
     "status": "In progress",
     "image": "assets/bork-icon-20261123.png",
+    "demoVideo": {
+      "src": "assets/bork-demo.mp4",
+      "title": "Bork app demo"
+    },
     "summary": "A Flutter app concept to help dog owners find nearby playmates and make it easier for dogs to socialise.",
     "description": [
       "The goal: make it easier for dogs to find nearby playmates, especially where welcoming dog-owner communities can be hard to find in Singapore.",
@@ -19,6 +23,11 @@
     "link": "",
     "github": "https://github.com/actuallycoding/bork_app",
     "updates": [
+      {
+        "date": "2026-12-03",
+        "title": "Built out the signup and onboarding foundation",
+        "details": "Added a signup draft model and state with local draft storage, shared validators, and a signup form flow that restores, validates, and saves the dog's name locally. Also expanded the shared light/dark theme and dimensions, beach background, and themed buttons, and improved onboarding persistence and navigation. Signup data remains local; Supabase submission and backend authentication are not implemented."
+      },
       {
         "date": "2026-11-23",
         "title": "Updated the Bork project icon",

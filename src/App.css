@@ -459,6 +459,15 @@
   font-size: var(--text-nav);
 }
 
+.project-demo-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background-color: var(--bg);
+}
+
 .project-description {
   color: var(--text);
 }
