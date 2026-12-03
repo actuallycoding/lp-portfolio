@@ -64,6 +64,22 @@ function ProjectCard({ project }) {
         <p className="project-summary">{project.summary}</p>
       </section>
 
+      {project.demoVideo && (
+        <section className="project-section project-demo">
+          <h3>App Demo</h3>
+          <video
+            className="project-demo-video"
+            controls
+            playsInline
+            preload="metadata"
+            aria-label={project.demoVideo.title}
+          >
+            <source src={project.demoVideo.src} type="video/mp4" />
+            Your browser does not support embedded videos.
+          </video>
+        </section>
+      )}
+
       <section className="project-section">
         <h3>Project Notes</h3>
         {Array.isArray(project.description) ? (
